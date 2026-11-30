@@ -134,5 +134,11 @@ crashlytics-build.properties
 # UI Toolkit auto generated files
 /UIElementsSchema/
 
+**bin
+**obj
+**.vs
+**packages
+**/csproj.user
+
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
